@@ -9,6 +9,7 @@ The Y location on the map for this puzzle
 The number of puzzle pieces
 ### type:
 The type of puzzle.
+
 Possible values:
 * "LIGHT"
 * "SPIN"
@@ -18,6 +19,7 @@ The position of the perspective camera.  This is used for "SPIN" puzzles.  The c
 LIGHT puzzles use an orthographic camera, so this is the width of the camera's view.  Ex. 12 will show smaller cubes when compared to 6.
 ### face:
 The direction the player was facing.
+
 Possible values:
 * "N"
 * "E"
@@ -28,6 +30,7 @@ The human description of the puzzle to help the user.
 ### connection:
 ### direction:
 The way each cube faces or number of light on.  For example if you have three cubes it would look like ["N","E","W"].
+
 Possible values:
 * "N"
 * "E"
