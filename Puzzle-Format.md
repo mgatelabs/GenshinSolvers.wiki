@@ -19,7 +19,7 @@ Possible values:
 * "SPIN" - Puzzle cubes rotate
 
 ### camera:
-The position of the perspective camera.  This is used for "SPIN" puzzles.  The camera is always looking at (0,0,0), so this is the position it ### will look from in [x (left/right),y(up/down),z(front/back)] format
+The position of the perspective camera.  This is used for "SPIN" puzzles.  The camera is always looking at (0,0,0), so this is the position it ### will look from in `[x (left/right),y(up/down),z(front/back)]` format
 
 ### ortho:
 LIGHT puzzles use an orthographic camera, so this is the width of the camera's view.  Ex. 12 will show smaller cubes when compared to 6.
@@ -39,10 +39,10 @@ The human description of the puzzle to help the user.
 ### connection:
 This is an array of connections.  For most puzzles when you hit one cube, one or more other cubes will also change.  This is how you define the connections.
 
-For example assume you have a 3 cube puzzle like this [0] <> [1] <> [2].  The connections for this would be [[1], [0,2], [1]]
+For example assume you have a 3 cube puzzle like this `[0] <> [1] <> [2]`.  The connections for this would be `[[1], [0,2], [1]]`
 
 ### direction:
-The way each cube faces or number of light on.  For example if you have three cubes it would look like ["N","E","W"].
+The way each cube faces or number of light on.  For example if you have three cubes it would look like `["N","E","W"]`.
 
 Possible values:
 * "N" - North
@@ -54,4 +54,4 @@ Possible values:
 * "3" - Three Lights
 
 ### position:
-The position for each cube in the puzzle.  In the following format [[x,y,z],[x,y,z],[x,y,z]...]
+The position for each cube in the puzzle.  In the following format `[[x,y,z],[x,y,z],[x,y,z]...]`
