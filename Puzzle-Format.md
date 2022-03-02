@@ -19,7 +19,7 @@ Possible values:
 * "SPIN" - Puzzle cubes rotate
 
 ### camera:
-The position of the perspective camera.  This is used for "SPIN" puzzles.  The camera is always looking at (0,0,0), so this is the position it ### will look from in `[x (left/right),y(up/down),z(front/back)]` format
+The position of the perspective camera.  This is used for "SPIN" puzzles.  The camera is always looking at (0,0,0), so this is the position it will look from in `[x (left/right),y(up/down),z(front/back)]` format
 
 ### ortho:
 LIGHT puzzles use an orthographic camera, so this is the width of the camera's view.  Ex. 12 will show smaller cubes when compared to 6.
