@@ -8,7 +8,10 @@ The Y location on the map for this puzzle
 ### count:
 The number of puzzle pieces
 ### type:
-The type of puzzle.  Values: "LIGHT", "SPIN"
+The type of puzzle.
+Possible values:
+* "LIGHT"
+* "SPIN"
 ### camera:
 The position of the perspective camera.  This is used for "SPIN" puzzles.  The camera is always looking at (0,0,0), so this is the position it ### will look from in [x (left/right),y(up/down),z(front/back)] format
 ### ortho:
