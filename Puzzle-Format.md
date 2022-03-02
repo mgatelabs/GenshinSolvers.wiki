@@ -11,8 +11,8 @@ The number of puzzle pieces
 The type of puzzle.
 
 Possible values:
-* "LIGHT"
-* "SPIN"
+* "LIGHT" - Puzzle changes number of lit lights
+* "SPIN" - Puzzle cubes rotate
 ### camera:
 The position of the perspective camera.  This is used for "SPIN" puzzles.  The camera is always looking at (0,0,0), so this is the position it ### will look from in [x (left/right),y(up/down),z(front/back)] format
 ### ortho:
@@ -21,10 +21,10 @@ LIGHT puzzles use an orthographic camera, so this is the width of the camera's v
 The direction the player was facing.
 
 Possible values:
-* "N"
-* "E"
-* "S"
-* "W"
+* "N" - North
+* "E" - East
+* "S" - South
+* "W" - West
 ### description:
 The human description of the puzzle to help the user.
 ### connection:
@@ -32,11 +32,13 @@ The human description of the puzzle to help the user.
 The way each cube faces or number of light on.  For example if you have three cubes it would look like ["N","E","W"].
 
 Possible values:
-* "N"
-* "E"
-* "S"
-* "W"
-* "1"
-* "2"
-* "3"
+* "N" - North
+* "E" - East
+* "S" - South
+* "W" - West
+* "1" - One Light
+* "2" - Two Lights
+* "3" - Three Lights
+
 ### position:
+The position for each cube in the puzzle.  In the following format [[x,y,z],[x,y,z],[x,y,z]...]
