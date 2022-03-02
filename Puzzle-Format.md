@@ -39,7 +39,7 @@ The human description of the puzzle to help the user.
 ### connection:
 This is an array of connections.  For most puzzles when you hit one cube, one or more other cubes will also change.  This is how you define the connections.
 
-For example assume you have a 3 cube puzzle like this `[0] <> [1] <> [2]`.  The connections for this would be `[[1], [0,2], [1]]`
+For example assume you have a 3 cube puzzle like this `[0] <> [1] <> [2]`.  The connections would be `[[1], [0,2], [1]]`
 
 ### direction:
 The way each cube faces or number of light on.  For example if you have three cubes it would look like `["N","E","W"]`.
