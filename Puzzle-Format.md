@@ -41,6 +41,9 @@ This is an array of connections.  For most puzzles when you hit one cube, one or
 
 For example assume you have a 3 cube puzzle like this `[0] <> [1] <> [2]`.  The connections would be `[[1], [0,2], [1]]`
 
+### edit:
+This is optional.  An array of true/false to state if the puzzle piece can be edited.  This is only useful if the item is fixed.
+
 ### direction:
 The way each cube faces or number of light on.  For example if you have three cubes it would look like `["N","E","W"]`.
 
