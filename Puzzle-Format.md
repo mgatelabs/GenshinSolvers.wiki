@@ -1,12 +1,18 @@
 
 ### id:
-The unique identifier for this puzzle.  This value has already been set.
+The unique identifier for this puzzle.
+
+**This value has already been filled in.**
 
 ### x:
-The X location on the map for this puzzle.  This value has already been set.
+The X location on the map for this puzzle.
+
+**This value has already been filled in.**
 
 ### y:
-The Y location on the map for this puzzle.  This value has already been set.
+The Y location on the map for this puzzle.
+
+**This value has already been filled in.**
 
 ### count:
 The number of puzzle pieces
@@ -58,3 +64,8 @@ Possible values:
 
 ### position:
 The position for each cube in the puzzle.  In the following format `[[x,y,z],[x,y,z],[x,y,z]...]`
+
+### island:
+This value is used to link the puzzle to an island for stat tracking.
+
+**This value has already been filled in.**
