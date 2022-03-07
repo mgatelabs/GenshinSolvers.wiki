@@ -30,6 +30,10 @@ The position of the perspective camera.  This is used for "SPIN" puzzles.  The c
 ### ortho:
 LIGHT puzzles use an orthographic camera, so this is the width of the camera's view.  Ex. 12 will show smaller cubes when compared to 6.
 
+Smaller values makes the cubes appear larger.
+
+![ortho_values](https://user-images.githubusercontent.com/6304749/157102443-266832af-dd37-4a7a-8156-2c1f5285ee7e.png)
+
 ### face:
 The direction the player was facing.
 
