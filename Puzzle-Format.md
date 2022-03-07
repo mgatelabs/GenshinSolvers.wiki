@@ -60,6 +60,10 @@ In the previous image, cube 0, 2 and 4 are not user interactable, so their conne
 ### edit:
 This is optional.  An array of true/false to state if the puzzle piece can be edited.  This is only useful if the item is fixed.
 
+Puzzle [x14199](https://mgatelabs.github.io/GenshinSolvers/puzzle/x14199) is a good example of how edit works.  The central cube will not rotate.
+
+`[true, true, true, true, false]`
+
 ### direction:
 The way each cube faces or number of light on.  For example if you have three cubes it would look like `["N","E","W"]`.
 
