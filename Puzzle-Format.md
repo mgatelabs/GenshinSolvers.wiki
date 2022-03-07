@@ -49,6 +49,14 @@ The human description of the puzzle to help the user.
 ### connection:
 This is an array of connections.  For most puzzles when you hit one cube, one or more other cubes will also change.  This is how you define the connections.
 
+#### Example
+
+![connections](https://user-images.githubusercontent.com/6304749/157103251-0157391f-c427-41eb-85f4-14509b578d89.png)
+
+`[[], [0, 2], [], [2, 4], []]`
+
+In the previous image, cube 0, 2 and 4 are not user interactable, so their connections are [].  Cube 1 will trigger 0 and 2 to move, so a connection for [0,2].  And lastly cube 3 will trigger 2 and 4, so [2, 4].
+
 For example assume you have a 3 cube puzzle like this `[0] <> [1] <> [2]`.  The connections would be `[[1], [0,2], [1]]`
 
 ### edit:
