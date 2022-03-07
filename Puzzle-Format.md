@@ -57,8 +57,6 @@ This is an array of connections.  For most puzzles when you hit one cube, one or
 
 In the previous image, cube 0, 2 and 4 are not user interactable, so their connections are [].  Cube 1 will trigger 0 and 2 to move, so a connection for [0,2].  And lastly cube 3 will trigger 2 and 4, so [2, 4].
 
-For example assume you have a 3 cube puzzle like this `[0] <> [1] <> [2]`.  The connections would be `[[1], [0,2], [1]]`
-
 ### edit:
 This is optional.  An array of true/false to state if the puzzle piece can be edited.  This is only useful if the item is fixed.
 
