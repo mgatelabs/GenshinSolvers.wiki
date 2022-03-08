@@ -12,3 +12,9 @@ Hide It
 ## Positioning
 
 Try to get the cubes in the center of the frame.  Having them near the edge will cause trouble.
+
+For example here is the start of a image gathering session.  The cubes are centered and the direction information is obtained.
+![puzzle_start](https://user-images.githubusercontent.com/6304749/157140431-3d198930-2f03-410e-85ec-421138b69895.jpg)
+
+This is the final picture with the safety 4:3 guide put on top.
+![puzzle_finish](https://user-images.githubusercontent.com/6304749/157140823-1416c3a2-8ed2-4dd5-81f6-4097bddd6039.jpg)
